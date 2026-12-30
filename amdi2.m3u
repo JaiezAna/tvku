@@ -20,7 +20,12 @@ https://v10.siar.us/rctv/live/playlist.m3u8
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://thumbor.prod.vidiocdn.com/-MEB2a6J4sB6SvBDimCb7JYP6WY=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/734/131514.png" group-title="AmiAdi-TV 🇮🇩",Trans7 HD
-https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w2020676525_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg2Mzc4OTg0MTMmd293emF0b2tlbmhhc2g9TC12TXFRTGEtbzlmY2Qyd2pqTmJHb0hLQUdadjZSbkp5dHNkbzFjeTZ0TT0=.m3u8
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:contentlookup=false
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; SM-A556B) AppleWebKit/537.36 (KHTML, like Gecko) Edg/159.0.0.0 Mobile Safari/537.36
+https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w969201293_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg2MzgzNTM1MzAmd293emF0b2tlbmhhc2g9WmFfMW1JQ1k1T01QSy0wendPUmpFbmZza1JOM19Zdi0xbF8tcFNKNDhLcz0=.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://thumbor.prod.vidiocdn.com/-MEB2a6J4sB6SvBDimCb7JYP6WY=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/734/131514.png" group-title="AmiAdi-TV 🇮🇩",Trans7 HD
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
